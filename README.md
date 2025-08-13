@@ -1,0 +1,3 @@
+# Trivia
+
+Implemented a multiplayer trivia game using C and low-level socket programming, allowing up to three players to connect. Developed the server application to manage multiple client connections, handle player entry, broadcast questions from external text files, receive answers, and track scores; Developed the client application, allowing players to connect to a configurable server address and port, submit answers, and receive instant game feedback. Used debugging, error handling, and process management techniques to handle any disconnections throughout the game. Utilized knowledge of Linux-based development to compile, run, and troubleshoot applications in Ubuntu.
